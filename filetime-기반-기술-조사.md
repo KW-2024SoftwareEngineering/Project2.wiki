@@ -12,8 +12,8 @@ int tm_wday // 요일 (0-6, 0은 일요일)
 int tm_yday // 년 중 일 (0-365)
 int tm_isdst // 서머타임 플래그
 ```
+time_t 값을 localtime 함수에 전달하면 해당 시간을 tm 구조체로 변환 가능하다.
 
-tm 구조체는 time_t 값(초 단위로 표현된 캘린더 시간)과 연계되어 사용됩니다. time_t 값을 localtime 함수에 전달하면 해당 시간을 tm 구조체로 변환 가능하다.
 
 ## localtime
  C 표준 라이브러리 함수로 time.h 헤더 파일에 정의되어 있음.
