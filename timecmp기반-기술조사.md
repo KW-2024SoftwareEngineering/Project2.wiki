@@ -5,3 +5,6 @@
 
 
 ***
+![image](https://github.com/KW-2024SoftwareEngineering/Project2/assets/108661244/b96951c3-0c2e-48fd-b211-805ce1df7b30)
+
+tm구조체의 변수인 tm_hour과 tm_min을 통해서 시간을 비교한다.
